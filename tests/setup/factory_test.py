@@ -32,4 +32,4 @@ class TestGenNasmBundleFactory(unittest.TestCase):
             GenNasmBundleFactory.create_bundle(options)
 
     def test_get_version(self) -> None:
-        self.assertEqual(GenNasmBundleFactory.get_version(), '1.0.4')
+        self.assertEqual(GenNasmBundleFactory.get_version(), '1.0.5')

@@ -9,13 +9,22 @@ The README is used to introduce the tool and provide instructions on
 how to install the tool, any machine dependencies it may have and any
 other information that should be provided before the tool is installed.
 
-|gen_nasm python checker| |gen_nasm python package| |github issues| |documentation status| |github contributors|
+|gen_nasm python checker| |gen_nasm python package| |gen_nasm interface checker| |gen_nasm isp checker| |gen_nasm srp checker| |github issues| |documentation status| |github contributors|
 
 .. |gen_nasm python checker| image:: https://github.com/vroncevic/gen_nasm/actions/workflows/gen_nasm_python_checker.yml/badge.svg
    :target: https://github.com/vroncevic/gen_nasm/actions/workflows/gen_nasm_python_checker.yml
 
 .. |gen_nasm python package| image:: https://github.com/vroncevic/gen_nasm/actions/workflows/gen_nasm_package_checker.yml/badge.svg
-   :target: https://github.com/vroncevic/gen_nasm/actions/workflows/gen_nasm_package.yml
+   :target: https://github.com/vroncevic/gen_nasm/actions/workflows/gen_nasm_package_checker.yml
+
+.. |gen_nasm interface checker| image:: https://github.com/vroncevic/gen_nasm/actions/workflows/gen_nasm_interface_checker.yml/badge.svg
+   :target: https://github.com/vroncevic/gen_nasm/actions/workflows/gen_nasm_interface_checker.yml
+
+.. |gen_nasm isp checker| image:: https://github.com/vroncevic/gen_nasm/actions/workflows/gen_nasm_isp_checker.yml/badge.svg
+   :target: https://github.com/vroncevic/gen_nasm/actions/workflows/gen_nasm_isp_checker.yml
+
+.. |gen_nasm srp checker| image:: https://github.com/vroncevic/gen_nasm/actions/workflows/gen_nasm_srp_checker.yml/badge.svg
+   :target: https://github.com/vroncevic/gen_nasm/actions/workflows/gen_nasm_srp_checker.yml
 
 .. |github issues| image:: https://img.shields.io/github/issues/vroncevic/gen_nasm.svg
    :target: https://github.com/vroncevic/gen_nasm/issues
@@ -63,10 +72,8 @@ To install **gen_nasm** type the following
     cd gen_nasm-x.y.z/
     # python3
     wget https://bootstrap.pypa.io/get-pip.py
-    python3 get-pip.py 
-    python3 -m pip install --upgrade setuptools
-    python3 -m pip install --upgrade pip
-    python3 -m pip install --upgrade build
+    python3 get-pip.py
+    python3 -m pip install --upgrade pip setuptools packaging build
     pip3 install -r requirements.txt
     python3 -m build --no-isolation --wheel
     pip3 install ./dist/gen_nasm-*-py3-none-any.whl
@@ -209,7 +216,7 @@ More documentation and info at
 
 |license gpl v3| |license apache 2.0|
 
-Copyright (C) 2025 - 2026 by `vroncevic.github.io/gen_nasm <https://vroncevic.github.io/gen_nasm>`_
+Copyright (C) 2025 - 2027 by `vroncevic.github.io/gen_nasm <https://vroncevic.github.io/gen_nasm>`_
 
 **gen_nasm** is free software; you can redistribute it and/or modify
 it under the same terms as Python itself, either Python version 3.x or,
