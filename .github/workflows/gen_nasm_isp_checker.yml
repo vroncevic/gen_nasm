@@ -5,16 +5,13 @@ permissions:
 
 on:
   push:
-    branches: [ main ]
+    branches: [ master, main ]
     paths:
       - 'gen_nasm/**/*.py'
-      - 'setup.py'
   pull_request:
-    branches: [ main ]
+    branches: [ master, main ]
     paths:
       - 'gen_nasm/**/*.py'
-      - 'setup.py'
-
 jobs:
   isp_gate:
     runs-on: ubuntu-latest

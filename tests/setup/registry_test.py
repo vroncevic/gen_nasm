@@ -72,4 +72,4 @@ class TestGenNasmBundleRegistry(unittest.TestCase):
             GenNasmBundleRegistry.create_bundle(None)
 
     def test_get_version(self) -> None:
-        self.assertEqual(GenNasmBundleRegistry.get_version(), '1.0.4')
+        self.assertEqual(GenNasmBundleRegistry.get_version(), '1.0.5')

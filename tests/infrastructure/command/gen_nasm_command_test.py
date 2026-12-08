@@ -55,3 +55,8 @@ class TestGenNasmCommand(unittest.TestCase):
         definition = GenNasmCommandDefinition()
         executor = GenNasmCommandExecutor(definition)
         self.assertTrue(isinstance(str(executor), str))
+
+    def test_executor_get_definition(self) -> None:
+        definition = GenNasmCommandDefinition()
+        executor = GenNasmCommandExecutor(definition)
+        self.assertEqual(executor.get_definition(), definition)

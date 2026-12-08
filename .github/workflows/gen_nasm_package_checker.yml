@@ -1,17 +1,17 @@
 name: gen_nasm_package_checker
 on:
   push:
-    branches: [ main ]
+    branches: [ master, main ]
     paths:
       - 'gen_nasm/**'
       - 'tests/**'
-      - 'setup.py'
+      - 'pyproject.toml'
   pull_request:
-    branches: [ main ]
+    branches: [ master, main ]
     paths:
       - 'gen_nasm/**'
       - 'tests/**'
-      - 'setup.py'
+      - 'pyproject.toml'
 jobs:
   build:
     runs-on: ubuntu-latest

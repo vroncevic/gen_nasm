@@ -2,16 +2,13 @@ name: gen_nasm_python_checker
 
 on:
   push:
-    branches: [ main ]
+    branches: [ master, main ]
     paths:
       - 'gen_nasm/**/*.py'
-      - 'setup.py'
   pull_request:
-    branches: [ main ]
+    branches: [ master, main ]
     paths:
       - 'gen_nasm/**/*.py'
-      - 'setup.py'
-
 permissions:
   contents: read
 
